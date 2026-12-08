@@ -19,6 +19,7 @@ This portfolio contains labs and projects built with tools such as:
 <li>Cisco Packet Tracer</li>
 <li>Wireshark</li>
 <li>SIEM technologies</li>
+<li>Hack Range Mentorship</li>
 <li>Other networking and security tools</li>
 </ul>
 
