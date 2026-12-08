@@ -5,14 +5,14 @@
 
 <a href="https://github.com/users/TeresaJ12/projects/2">Certificates Timeline</a>, <a href="https://github.com/users/TeresaJ12/projects/1">Cisco Packet Tracer Labs List</a>
 
-<h2>💻 Cybersecurity Portfolio</h2>
+<h2>Cybersecurity Portfolio</h2>
 
 <p>This is a growing collection of hands-on labs and projects focused on networking and cybersecurity.  
 This repository documents my practical training as I transition into the cybersecurity field.</p>
 
 ---
 
-<h3>📌 About This Repository</h3>
+<h3>About This Repository</h3>
 
 This portfolio contains labs and projects built with tools such as:
 <ul>
@@ -27,7 +27,7 @@ This portfolio contains labs and projects built with tools such as:
 
 ---
 
-<h3>📒 Languages and Tools</h3>
+<h3>Languages and Tools</h3>
 
 <ul>
 <li>**Networking:** Cisco Packet Tracer, Routing & Switching, VLANs, Subnetting</li>
